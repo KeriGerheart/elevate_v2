@@ -1,0 +1,42 @@
+{
+  "name": "elevate-membders",
+  "version": "2.0.0",
+  "description": "Boilerplate with Tailwind CSS, Gulp4, cross-env, sourcemaps, concat, CSS & HTML minification, uglify, image optimization, template partials, BrowserSync, Slick Slider, and Animate On Scroll. Ready for deployment.",
+  "author": "Keri Gerheart",
+  "license": "MIT",
+  "homepage": "kerigerheart@gmail.com",
+  "scripts": {
+    "start": "gulp",
+    "dev": "gulp serve",
+    "prod": "cross-env NODE_ENV=prod gulp"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.3",
+    "aos": "^2.3.4",
+    "browser-sync": "^2.26.3",
+    "cross-env": "^7.0.2",
+    "gulp": "^4.0.2",
+    "gulp-clean": "^0.4.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-html-partial": "^1.0.1",
+    "gulp-htmlmin": "^5.0.1",
+    "gulp-if": "^2.0.2",
+    "gulp-imagemin": "^5.0.3",
+    "gulp-js-import": "^1.0.6",
+    "gulp-order": "^1.2.0",
+    "gulp-postcss": "^9.0.1",
+    "gulp-sourcemaps": "^2.6.5",
+    "gulp-uglify-es": "^3.0.0",
+    "jquery": "^3.5.1",
+    "postcss": "^8.4.21",
+    "postcss-cli": "^10.1.0",
+    "slick-carousel": "^1.8.1",
+    "tailwindcss": "^3.2.7"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^5.13.0",
+    "alpinejs": "^3.14.9",
+    "autoprefixer": "^10.4.14"
+  }
+}

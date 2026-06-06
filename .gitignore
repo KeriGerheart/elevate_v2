@@ -1,0 +1,8 @@
+.svn
+.idea
+/.well-known
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+/.htaccess

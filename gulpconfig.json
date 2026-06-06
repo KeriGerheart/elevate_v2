@@ -1,0 +1,8 @@
+{
+  "browserSyncOptions": {
+    "proxy": {
+      "target": "https://elevate.local"
+    },
+    "notify": true
+  }
+}

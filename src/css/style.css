@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+/* Slick Slider */
+@import "../../node_modules/slick-carousel/slick/slick.css";
+@import "../../node_modules/slick-carousel/slick/slick-theme.css";
+
+/* Animate On Scroll */
+@import "../../node_modules/aos/dist/aos.css";
+
+/* Font Awesome */
+@import "./fa.css";
+@import "../../node_modules/@fortawesome/fontawesome-free/css/fontawesome.min.css";
+
+/* Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    font-family: "PT Sans", sans-serif;
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 40px;
+    }
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+a.button_primary {
+    background: #338d94;
+    color: #fff;
+    display: flex;
+    gap: 6px;
+    border-radius: 8px;
+    padding: 12px 18px;
+    justify-content: center;
+}
+
+a.button_primary img {
+    width: 18px;
+}
